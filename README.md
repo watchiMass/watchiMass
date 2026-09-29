@@ -9,10 +9,11 @@ A Platform Engineer passionate about building resilient systems, cloud infrastru
 - Kubernetes & container orchestration
 - Observability 
 - Cloud Security
-- AWS & GCP
--  Python · Java · Go
-- Distributed
+- Distributed systems
+- Event-driven engineering
 - Databases
+- AWS
+-  Python · Go
 - ❤️ Open source
 - 🐧 Linux
 
